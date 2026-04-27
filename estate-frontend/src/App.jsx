@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 
-const API_BASE = "http://localhost:8000"; // Change to your backend URL
+const API_BASE = "https://ai-chatbot-qim2.onrender.com"; // Change to your backend URL
 
 // ─── ICONS ────────────────────────────────────────────────────────────────────
 const Icon = ({ d, size = 20, ...props }) => (
